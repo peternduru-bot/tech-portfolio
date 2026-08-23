@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peter Nduru | Software Developer & Tech Builder</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Particle Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation with Direct Section Links -->
+  <nav class="navbar">
+    <div class="nav-brand">PETER NDURU <span class="brand-badge">PRO</span></div>
+    <div class="nav-links">
+      <a href="#about">ABOUT</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#services">SERVICES</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+    <div class="status-pill">
+      <span class="status-dot"></span>
+      <span>OPEN TO NEW TECH CHALLENGES</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <h1 class="giant-heading">
+          <span class="gradient-text glow-effect">Tech that</span><br>
+          <span class="dim-text floating-word">works</span><br>
+          <span class="accent-text">for you.</span>
+        </h1>
+
+        <!-- Animated Typing Subtitle -->
+        <div class="typewriter-container">
+          <span class="type-prefix">> ROLE: </span>
+          <span id="typewriter-text"></span>
+          <span class="cursor">|</span>
+        </div>
+
+        <p class="hero-subtext">
+          I'm Peter Nduru — a highly curious, naturally talented developer driven by deep technical problem-solving. I build high-performance web platforms, enterprise financial tools, and digital solutions.
+        </p>
+        
+        <!-- Interactive Multi-Section Scroll Button -->
+        <div class="hero-cta-wrapper">
+          <button id="next-section-btn" class="scroll-btn pulse-glow">
+            <span>Scroll To Next Section</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="dark-card tech-bg-overlay tilt-card">
+          <div class="est-badge">EST.<br>2026</div>
+          <div class="card-bottom">
+            <span class="eyebrow">THE GOOD KIND OF TECHNICAL</span>
+            <h2 class="card-title">Clear answers.</h2>
+            <div class="meta-row">
+              <span>LOCATION: NAIROBI, KE</span>
+              <span>MODE: BUILDER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="banner-section">
+    <div class="banner-container">
+      <span class="eyebrow-light">A LITTLE ABOUT ME</span>
+      <h2 class="statement-heading">
+        Curiosity drives my code. Talent turns complex systems into seamless experiences.
+      </h2>
+      <p class="about-extended-text">
+        I don't just write code; I explore how systems work under the hood. Whether it's architecting real-time payment reconciliation engines, secure trust platforms, or sleek e-commerce experiences, my goal is always the same: eliminate complexity, solve the core problem, and deliver 100% professional results.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Projects Showcase Section -->
+  <section id="projects" class="projects-section">
+    <div class="section-head-dark">
+      <span class="eyebrow-light">FEATURED WORK</span>
+      <h2 class="section-title-light">Software & Platforms Built.</h2>
+      <p class="section-instruction">Click any project card to view presentation specs</p>
+    </div>
+
+    <div class="projects-grid">
+      
+      <!-- ClearRail Card -->
+      <div class="project-card tilt-card" data-title="ClearRail" data-tag="FINTECH / RECONCILIATION" data-desc="Enterprise matching engine designed to process and reconcile transactions in real time across M-Pesa, PesaLink ISO 20022, Visa networks, and core banking ledgers. Features live exception queues and automated issue resolution." data-tech="JavaScript, Glassmorphic UI, Core Banking API">
+        <div class="project-tag">FINTECH / RECONCILIATION</div>
+        <h3 class="project-title">ClearRail</h3>
+        <p class="project-desc">
+          Enterprise matching engine designed to process and reconcile transactions in real time across M-Pesa, PesaLink ISO 20022, Visa networks, and core banking ledgers.
+        </p>
+        <div class="tech-stack">
+          <span>JavaScript</span>
+          <span>Glassmorphic UI</span>
+          <span>Core Banking API</span>
+        </div>
+      </div>
+
+      <!-- BomaTrust Card -->
+      <div class="project-card tilt-card" data-title="BomaTrust" data-tag="ESCROW / SECURE PLATFORM" data-desc="A secure trust platform built to protect digital transactions and escrow agreements. Engineered with strict verification protocols, user security workflows, and transparent record-keeping." data-tech="Web Architecture, Security Protocols, Escrow Engine">
+        <div class="project-tag">ESCROW / SECURE PLATFORM</div>
+        <h3 class="project-title">BomaTrust</h3>
+        <p class="project-desc">
+          A secure trust platform built to protect digital transactions and escrow agreements. Engineered with strict verification protocols and transparent record-keeping.
+        </p>
+        <div class="tech-stack">
+          <span>Web Architecture</span>
+          <span>Security Protocols</span>
+          <span>Escrow Engine</span>
+        </div>
+      </div>
+
+      <!-- PB-Kicks Card -->
+      <div class="project-card tilt-card" data-title="PB-Kicks" data-tag="E-COMMERCE / FOOTWEAR" data-desc="A modern, high-conversion e-commerce brand interface for premium sneakers and footwear. Built with responsive product filtering, dynamic catalogs, and modern shopper UX." data-tech="UI/UX Design, E-Commerce Engine, Mobile First">
+        <div class="project-tag">E-COMMERCE / FOOTWEAR</div>
+        <h3 class="project-title">PB-Kicks</h3>
+        <p class="project-desc">
+          A modern, high-conversion e-commerce brand interface for premium sneakers and footwear. Built with responsive filtering and dynamic catalogs.
+        </p>
+        <div class="tech-stack">
+          <span>UI/UX Design</span>
+          <span>E-Commerce Engine</span>
+          <span>Mobile First</span>
+        </div>
+      </div>
+
+      <!-- MediConnect Card -->
+      <div class="project-card tilt-card" data-title="MediConnect" data-tag="HEALTHCARE / TELEMEDICINE" data-desc="A digital health platform bridging patients and healthcare providers. Enables secure virtual appointments, digital prescription routing, and record synchronization." data-tech="Telehealth API, HIPAA Compliance, Real-time Chat">
+        <div class="project-tag">HEALTHCARE / TELEMEDICINE</div>
+        <h3 class="project-title">MediConnect</h3>
+        <p class="project-desc">
+          A digital health platform bridging patients and healthcare providers. Enables secure virtual appointments and prescription routing.
+        </p>
+        <div class="tech-stack">
+          <span>Telehealth API</span>
+          <span>HIPAA Compliance</span>
+          <span>Real-time Chat</span>
+        </div>
+      </div>
+
+      <!-- Credo-Wallet Card -->
+      <div class="project-card tilt-card" data-title="Credo-Wallet" data-tag="DIGITAL BANKING / FINTECH" data-desc="A secure multi-currency digital wallet application built for seamless peer-to-peer transfers, instant bill payments, and automated budget management." data-tech="Fintech API, Encryption, P2P Payments">
+        <div class="project-tag">DIGITAL BANKING / FINTECH</div>
+        <h3 class="project-title">Credo-Wallet</h3>
+        <p class="project-desc">
+          A secure multi-currency digital wallet application built for seamless peer-to-peer transfers and automated budget management.
+        </p>
+        <div class="tech-stack">
+          <span>Fintech API</span>
+          <span>Encryption</span>
+          <span>P2P Payments</span>
+        </div>
+      </div>
+
+      <!-- Daily Vibe Card -->
+      <div class="project-card tilt-card" data-title="Daily Vibe" data-tag="LIFESTYLE / PRODUCTIVITY" data-desc="An intuitive lifestyle and habit tracking app designed to optimize personal routines. Features interactive mood mapping and daily task automation." data-tech="Interactive UX, Data Visualization, Progressive Web App">
+        <div class="project-tag">LIFESTYLE / PRODUCTIVITY</div>
+        <h3 class="project-title">Daily Vibe</h3>
+        <p class="project-desc">
+          An intuitive lifestyle and habit tracking app designed to optimize personal routines with mood mapping and task analytics.
+        </p>
+        <div class="tech-stack">
+          <span>Interactive UX</span>
+          <span>Data Viz</span>
+          <span>PWA</span>
+        </div>
+      </div>
+
+      <!-- AfriSew Card -->
+      <div class="project-card tilt-card" data-title="AfriSew" data-tag="FASHION / MANUFACTURING" data-desc="A digital marketplace connecting African fashion designers and tailors directly with global clients. Includes dynamic custom sizing tools." data-tech="Custom Configurator, E-Commerce Platform, Supply Chain API">
+        <div class="project-tag">FASHION / MANUFACTURING</div>
+        <h3 class="project-title">AfriSew</h3>
+        <p class="project-desc">
+          A digital marketplace connecting African fashion designers and tailors directly with global clients with custom sizing tools.
+        </p>
+        <div class="tech-stack">
+          <span>Configurator</span>
+          <span>E-Commerce</span>
+          <span>Supply Chain</span>
+        </div>
+      </div>
+
+      <!-- WebTechWave Card -->
+      <div class="project-card tilt-card" data-title="WebTechWave" data-tag="DIGITAL AGENCY / SERVICES" data-desc="A high-performance agency site showcasing web performance benchmarks, responsive design templates, and enterprise web transformation." data-tech="Performance Optimization, Design System, SEO Engine">
+        <div class="project-tag">DIGITAL AGENCY / SERVICES</div>
+        <h3 class="project-title">WebTechWave</h3>
+        <p class="project-desc">
+          A high-performance agency site showcasing web performance benchmarks, responsive design templates, and web transformations.
+        </p>
+        <div class="tech-stack">
+          <span>Optimization</span>
+          <span>Design System</span>
+          <span>SEO Engine</span>
+        </div>
+      </div>
+
+      <!-- Jones Delicious Bites Card -->
+      <div class="project-card tilt-card" data-title="Jones Delicious Bites" data-tag="RESTAURANT / FOOD TECH" data-desc="A full-stack culinary web ordering experience featuring digital menus, online reservation management, and live order tracking." data-tech="Online Ordering, Live Tracking, Payment Gateway">
+        <div class="project-tag">RESTAURANT / FOOD TECH</div>
+        <h3 class="project-title">Jones Delicious Bites</h3>
+        <p class="project-desc">
+          A full-stack culinary web ordering experience featuring digital menus, online reservation management, and live tracking.
+        </p>
+        <div class="tech-stack">
+          <span>Online Ordering</span>
+          <span>Live Tracking</span>
+          <span>Payment Gateway</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section id="services" class="services-section">
+    <div class="services-header">
+      <div class="services-title-col">
+        <span class="eyebrow">HOW I CAN HELP</span>
+        <h2>Useful tech, without the jargon.</h2>
+      </div>
+      <div class="services-sub-col">
+        <p>No black boxes. No confusing handoffs. Just practical, talented engineering support.</p>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card tilt-card">
+        <div class="card-head">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <span class="step-num">01</span>
+        </div>
+        <h3>Website design & builds</h3>
+        <p>Clean, conversion-focused web platforms built with precision, speed, and modern styling.</p>
+      </div>
+
+      <div class="service-card tilt-card">
+        <div class="card-head">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span class="step-num">02</span>
+        </div>
+        <h3>Tech support offerings</h3>
+        <p>Patient, practical help for the everyday technical roadblocks that slow your business down.</p>
+      </div>
+
+      <div class="service-card tilt-card">
+        <div class="card-head">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span class="step-num">03</span>
+        </div>
+        <h3>Digital problem-solving</h3>
+        <p>From custom escrow engines to financial reconciliation, I turn complex ideas into functional software.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+      <span class="eyebrow-light">START A PROJECT</span>
+      <h2 class="contact-heading">Let's build something extraordinary together.</h2>
+      <p class="contact-subtext">Have a project in mind, need tech support, or want to collaborate? Reach out directly:</p>
+
+      <div class="contact-grid">
+        <a href="tel:0115767069" class="contact-card pulse-glow">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">PHONE / CALL</span>
+            <span class="contact-value">0115767069</span>
+          </div>
+        </a>
+
+        <a href="mailto:pnduru6@gmail.com" class="contact-card pulse-glow">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">EMAIL ADDRESS</span>
+            <span class="contact-value">pnduru6@gmail.com</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Project Modal -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <span id="modal-tag" class="project-tag">TAG</span>
+      <h2 id="modal-title" class="project-title">Project Title</h2>
+      <p id="modal-desc" class="project-desc">Detailed presentation breakdown...</p>
+      <div id="modal-tech" class="tech-stack" style="margin-bottom: 24px;"></div>
+      <a id="modal-action" href="#contact" class="scroll-btn" style="width: 100%; justify-content: center;">Inquire About This Project</a>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
